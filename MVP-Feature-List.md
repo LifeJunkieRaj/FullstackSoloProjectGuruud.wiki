@@ -26,6 +26,7 @@
 * Users have a dedicated profile page that displays:
     * Short bio
     * User details
+         * Includes if you are a User or a Guru or Both
     * Feed of their "Asks" and "Advice"
 
 ### 6. Production README
