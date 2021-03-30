@@ -1,1 +1,1 @@
-![](https://github.com/LifeJunkieRaj/AppAcademyNovCohortSoloProject/blob/main/WikiDocs/Database_Schema.jpg?raw=true)
+![databaseSchema](https://user-images.githubusercontent.com/51893676/113029567-90f52080-915a-11eb-9f57-9b918c5c903f.jpg)
