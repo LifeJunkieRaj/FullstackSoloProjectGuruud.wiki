@@ -1,0 +1,1 @@
+![](https://github.com/LifeJunkieRaj/AppAcademyNovCohortSoloProject/blob/main/WikiDocs/Database_Schema.jpg?raw=true)
