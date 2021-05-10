@@ -1,4 +1,4 @@
-Welcome to the Helped Wiki!
+Welcome to the Guruud Wiki!
 
 * [MVP Feature List](https://github.com/LifeJunkieRaj/AppAcademyNovCohortSoloProject/wiki/MVP-Feature-List)
 * [Database Schema](https://github.com/LifeJunkieRaj/AppAcademyNovCohortSoloProject/wiki/Database-Schema)
